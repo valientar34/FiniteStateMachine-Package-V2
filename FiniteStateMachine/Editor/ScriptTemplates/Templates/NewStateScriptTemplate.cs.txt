@@ -1,0 +1,19 @@
+﻿using FiniteStateMachine;
+
+public class #SCRIPTNAME# : StateBase<#TARGETCLASS#>
+{
+    public override void OnEnter()
+    {
+
+    }
+
+    public override void OnTick()
+    {
+
+    }
+
+    public override void OnExit()
+    {
+
+    }
+}

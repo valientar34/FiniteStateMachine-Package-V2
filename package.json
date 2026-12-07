@@ -1,0 +1,9 @@
+{
+  "name": "valientar.fsm.core",
+  "author": {
+    "name": "Valientar Publishing"
+  },
+  "version": "2.2.1",
+  "displayName": "FiniteStateMachine-Package-v2.2",
+  "unity": "6000.0"
+}

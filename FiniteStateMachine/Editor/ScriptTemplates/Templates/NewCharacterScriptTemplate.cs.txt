@@ -1,0 +1,6 @@
+using FiniteStateMachine;
+
+public sealed class #SCRIPTNAME# : Character<#TARGETCLASS#>
+{
+
+}

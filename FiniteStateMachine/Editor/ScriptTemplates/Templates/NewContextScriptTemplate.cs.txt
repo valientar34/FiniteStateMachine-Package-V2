@@ -1,0 +1,19 @@
+﻿using FiniteStateMachine;
+using FiniteStateMachine.Events;
+
+public readonly struct #SCRIPTNAME# : IContext
+{
+    public Blackboard Blackboard { get; }
+    public EventBus EventBus { get; }
+
+    //public DataHolder<T> Data { get; }
+
+
+    public #SCRIPTNAME#(Blackboard blackboard, EventBus eventBus)
+    {
+        Blackboard = blackboard;
+        EventBus = eventBus;
+        
+        //Data = new();
+    }
+}

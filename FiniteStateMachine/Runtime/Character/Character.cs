@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace FiniteStateMachine
 {
-    public class Character<T> : MonoBehaviour where T : struct, IContext
+    public class Character<T> : MonoBehaviour, ICharacter where T : struct, IContext
     {
         public EventBus EventBus { get; } = new();
         protected Blackboard Blackboard { get; } = new();

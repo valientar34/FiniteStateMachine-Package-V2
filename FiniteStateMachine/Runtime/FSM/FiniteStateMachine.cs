@@ -49,6 +49,9 @@ namespace FiniteStateMachine
 
         public void WaybackState()
         {
+            if (_isInitialized == false)
+                return;
+
             CurrentState?.OnExit();
             EnterToState(PreviousState);
         }
